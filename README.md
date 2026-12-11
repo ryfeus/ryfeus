@@ -1,24 +1,24 @@
-### Hi! 👋
+# Hi, I’m Rustem Feyzkhanov 👋
 
-My name is Rustem and I'm a machine learning engineer at Instrumental and AWS ML Hero. Feel free to ask me questions about AWS and ML.
+I lead AI Platform engineering at Snorkel AI. I build the shared infrastructure teams use to train models, run agents, and evaluate what those agents actually do. I’m an [AWS AI Hero](https://aws.amazon.com/developer/community/heroes/rustem-feyzkhanov/) and write and speak about agent evaluation, inference, and serverless infrastructure.
 
-I maintain projects:
-- [lambda-packs](https://github.com/ryfeus/lambda-packs) - Packaged environments for AWS lambda which enable to use various python libraries
-- [gcf-packs](https://github.com/ryfeus/gcf-packs) - Packaged environments for Google Cloud Functions which enable to use various python libraries
-- [stepfunctions2processing](https://github.com/ryfeus/stepfunctions2processing) - Single deployment configurations for AWS Step functions with AWS Batch, AWS Fargate, Amazon SageMaker and more
+[Website](https://ryfeus.io/) · [LinkedIn](https://www.linkedin.com/in/ryfeus/)
 
-Check out my articles:
-- [Training models using Satellite imagery on Amazon Rekognition Custom Labels](https://ryfeus.medium.com/training-models-using-satellite-imagery-on-amazon-rekognition-custom-labels-dd44ac6a3812)
-- [Using custom docker image with SageMaker + AWS Step Functions](https://dev.to/aws-heroes/using-custom-docker-image-with-sagemaker-aws-step-functions-4b0k)
-- [Amazon CodeGuru Profiler for monitoring cloud applications](https://dev.to/aws-heroes/amazon-codeguru-profiler-for-monitoring-cloud-applications-2n32)
-- [How to serve deep learning models using TensorFlow 2.0 with Cloud Functions](https://cloud.google.com/blog/products/ai-machine-learning/how-to-serve-deep-learning-models-using-tensorflow-2-0-with-cloud-functions)
-- [Using the Serverless framework to deploy hybrid serverless/cluster workflows](https://www.serverless.com/blog/deploy-hybrid-serverless-cluster-workflows)
-- [Using TensorFlow and the Serverless Framework for deep learning and image recognition](https://www.serverless.com/blog/using-tensorflow-serverless-framework-deep-learning-image-recognition)
+## Open-source projects
 
-...and talks:
-- [Building Scalable End-to-End Deep Learning Pipeline in the Cloud](https://youtu.be/dItYwYupgsw)
-- [Serverless workflows for orchestration hybrid cluster-based and serverless processing](https://youtu.be/k4_63twwyVo)
-- [Serverless deep learning; or, How to port your TensorFlow model to AWS Lambda](https://youtu.be/6CQpYJHMhVo)
+- [AgentOps Simulation Loop](https://github.com/ryfeus/agentops-simulation-loop): Turn agent traces into reproducible scenarios and use isolated Harbor trials to verify what changed.
+- [Managed Agent Web + Slack](https://github.com/ryfeus/managed-agent-web-slack): A serverless reference app for continuing the same managed-agent conversation across Web and Slack, with an A2A task interface and an MCP adapter.
+- [Offline Evals for Coding Agents](https://github.com/ryfeus/offline-evals-for-coding-agents): Inspect saved coding-agent runs, patches, and verifier results without calling a model.
 
+## Selected writing
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/ryfeus) and my website [ryfeus.io](https://ryfeus.io/).
+- [Identity Is Part of the Action](https://ryfeus.io/blog/identity-is-part-of-the-action)
+- [Agents Don’t Watch. They Check Back.](https://ryfeus.io/blog/agents-dont-watch-they-check-back)
+- [Own the Tool, Govern the Result](https://ryfeus.io/blog/own-the-tool-govern-the-result)
+
+## Selected talks
+
+- [From Agent Traces to Agent Simulations: Closing the AgentOps Loop on AWS](https://www.youtube.com/watch?v=9WPNmMBrAQk), AWS Community Day Bay Area
+- [Isolation vs Autonomy: Choosing Sandboxes for Terminal AI Agents](https://www.youtube.com/watch?v=iNPV9EKnkEk), AWS Community Day
+
+Earlier serverless projects: [lambda-packs](https://github.com/ryfeus/lambda-packs), [gcf-packs](https://github.com/ryfeus/gcf-packs), and [stepfunctions2processing](https://github.com/ryfeus/stepfunctions2processing).
